@@ -28,21 +28,20 @@ To run this project, you will need the following Python libraries:
 ## Installation and Usage
 
 1. **Clone the repository:**
-   git clone git@github.com:username/repository-name.git
+   git clone git@github.com:dhruvaiyer2-netizen/Anomalous-Crowd-Detection-Project.git
 
 2. **Install the required packages:**
    pip install torch torchvision scikit-learn opencv-python numpy
 
 3. **Run the classifier:**
-   python classify.py --input path/to/video.mp4
+   python predict.py --input path/to/video.mp4
 
 ---
 
 ## Project Structure
 
 * /models: Contains the R3D-18 weights and the trained SVM model.
-* /scripts: Utility scripts for video preprocessing and frame extraction.
-* classify.py: The main script for running inference on new video files.
+* predict.py: The main script for running inference on new video files.
 
 ---
 
@@ -50,7 +49,6 @@ To run this project, you will need the following Python libraries:
 
 * Dhruva Iyer
 * A Ashiq Rasool
-* Zaid Nemat Khan
 
 ---
 
