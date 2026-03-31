@@ -1,0 +1,9 @@
+joblib
+numpy
+onnx
+opencv-python
+scikit-learn
+torch=
+torchvision
+tqdm
+
